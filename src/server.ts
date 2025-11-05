@@ -7,6 +7,7 @@ app.get("/health", (req, res) => {
     message: "OK",
     time: new Date(),
   });
+  // res.send("<button>click</click>");
 });
 
 export { app };
